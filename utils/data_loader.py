@@ -1,6 +1,9 @@
 import os
+
 import numpy as np
+
 from utils.preprocessing import load_image, load_mask
+
 
 def load_dataset(img_dir, mask_dir):
     images = []

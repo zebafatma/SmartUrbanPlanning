@@ -27,7 +27,7 @@ binary_mask = (pred > 0.8).astype(np.uint8) * 255
 
 binary_mask = cv2.resize(binary_mask, (img.shape[1], img.shape[0]))
 # Remove small noise using morphology
-kernel = np.ones((3,3), np.uint8)
+kernel = np.ones((3, 3), np.uint8)
 binary_mask = cv2.morphologyEx(binary_mask, cv2.MORPH_OPEN, kernel)
 
 
